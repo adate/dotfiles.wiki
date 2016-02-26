@@ -1,1 +1,1 @@
-<a>atte://open/offer?id=1</a>
+<a href="atte://open/offer?id=1">atte://open/offer?id=1</a>
